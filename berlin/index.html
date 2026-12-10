@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <![endif]-->
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Katy Börner</title>
+    <meta name="description"
+        content="Indiana University Professor specializing in scientometrics, informetrics, science of science studies, network science, cyberinfrastructure">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://cdn.jsdelivr.net/gh/vanillawc/wc-markdown@1/index.js" type="module"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body * {
+            font-family: 'Lato', sans-serif;
+        }
+
+        a,
+        a:visited,
+        a:link {
+            color: #00abff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Nav */
+        .navbar {
+            max-height: 64px;
+        }
+
+        .bg-dark {
+            background-color: #000007 !important;
+        }
+
+        .navbar-brand .logo {
+            margin-top: -8px;
+            height: 1.5rem;
+        }
+
+        .navbar .btn {
+            background: transparent;
+            color: #ffffff;
+        }
+
+        .navbar-expand-lg .navbar-nav .nav-link {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        .navbar-dark .navbar-nav .nav-link:focus,
+        .navbar-dark .navbar-nav .nav-link:hover {
+            color: rgba(255, 255, 255, 1);
+        }
+
+        @media screen and (min-width: 992px) {
+            .navbar .btn-contact {
+                display: inline-block;
+                font-weight: 400;
+                line-height: 1.5;
+                text-align: center;
+                vertical-align: middle;
+                cursor: pointer;
+                user-select: none;
+                border: 1px solid #ffffff;
+                padding: .375rem .75rem;
+                font-size: 1rem;
+                border-radius: .25rem;
+                transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+                color: #ffffff !important;
+            }
+
+            .navbar .btn-contact:hover {
+                background: #ffffff !important;
+                color: #000007 !important;
+            }
+
+            .nav-link,
+            .dropdown-item {
+                font-size: 1.125rem !important;
+            }
+        }
+
+        /* Main */
+        .main-container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .h2 {
+            padding-bottom: .5rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #757575;
+        }
+
+        .img-max {
+            max-width: 15rem;
+        }
+
+        .img-thumbnail {
+            border-radius: 0;
+            padding: 0.25rem;
+            border-color: #e0e0e0;
+        }
+
+        .publications {
+            height: 230px !important;
+        }
+
+        .shadow-sm:hover {
+            box-shadow: 0 .5rem .75rem rgba(0, 0, 0, 0.5) !important;
+        }
+
+        .logo-pas {
+            max-width: 5rem;
+        }
+
+        .no-decoration {
+            text-decoration: none !important;
+        }
+
+        #art-design .card * {
+            text-decoration: none !important;
+            color: #424242;
+        }
+
+        .card-reverse .icon {
+            max-width: 4rem;
+        }
+
+        .card-reverse .text-color {
+            color: #ffffff;
+        }
+
+        /* Aside */
+        .aside-links .btn {
+            width: 100%;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+            padding: .75rem 1rem;
+            border-radius: 0;
+        }
+
+        .aside-links a {
+            color: #424242;
+        }
+
+        .aside-links .btn:hover {
+            background-color: #000007;
+            color: #ffffff;
+            transition: background-color 0.7s ease;
+        }
+
+        #art-design-section .card-body {
+            color: #424242;
+        }
+
+        /* Footer */
+        .main-footer {
+            margin-top: 4rem;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer-content {
+            padding-top: .5rem;
+            padding-left: 1.5rem;
+        }
+
+        .hero {
+            padding-top: 3.5rem;
+            position: relative;
+        }
+
+        .hero .hero-img {
+            height: auto;
+        }
+
+        .text-hero {
+            font-family: 'Cormorant Garamond', serif;
+            position: absolute;
+            top: 0;
+            margin-top: 30%;
+            padding-left: 5%;
+            margin-bottom: auto;
+            margin-right: 50%;
+            font-size: 1.5rem;
+            line-height: 1em;
+            color: #ffffff;
+            text-shadow: 2px 3px 4px #000007;
+            z-index: 50;
+            display: block;
+        }
+
+        @media screen and (min-width: 480px) {
+            .text-hero {
+                margin-top: 20%;
+                font-size: 2.5rem;
+            }
+        }
+
+        @media screen and (min-width: 640px) {
+            .text-hero {
+                margin-top: 20%;
+                font-size: 3rem;
+            }
+        }
+
+        @media screen and (min-width: 992px) {
+            .hero {
+                background-image: url("img/hero-katy.jpg");
+                height: calc(100vh);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                min-height: 450px;
+            }
+
+            .text-hero {
+                font-family: 'Cormorant Garamond', serif;
+                margin-top: 0;
+                font-size: calc(16px + 48 * ((100vw - 320px) / 680));
+                line-height: 1em;
+                color: #ffffff;
+                text-shadow: 2px 3px 4px #000007;
+                z-index: 50;
+                display: block;
+                padding-top: 30vh;
+            }
+
+            .scroll-group>.row2 {
+                white-space: pre-wrap;
+                display: flex;
+            }
+        }
+
+        .anchor {
+            top: -64px;
+            position: relative;
+            display: block;
+        }
+
+        .navbar .dropdown {
+            margin: 0;
+            padding: 0;
+            position: unset;
+        }
+
+        .navbar>.container-fluid {
+            justify-content: flex-end;
+            position: relative;
+        }
+
+        .navbar .navbar-brand {
+            position: absolute;
+            top: 0;
+            left: 1rem;
+        }
+
+        .navbar .dropdown-menu {
+            width: 100%;
+            border-radius: 0;
+            box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar .dropdown-menu a {
+            padding-top: .5rem;
+            padding-bottom: .5rem;
+            color: #424242;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .navbar .dropdown-menu a:hover {
+            text-decoration: none;
+            background-color: #000007;
+            color: #ffffff;
+
+        }
+
+        .navbar .dropdown-toggle {
+            color: rgba(255, 255, 255, .55);
+            text-decoration: none;
+        }
+
+        .navbar .dropdown-toggle:hover,
+        .navbar .show:hover {
+            color: rgba(255, 255, 255, 1);
+        }
+
+        /* scroll section */
+        .scroll-group>.row2 {
+            overflow: scroll;
+            /* Show scrollbars */
+            white-space: nowrap;
+        }
+
+        .scroll-group>.row2>.col-xs-4 {
+            display: inline-block;
+            float: none;
+            margin-right: 25px;
+        }
+
+        /* Lightbox */
+        .img-thumbnail {
+            cursor: zoom-in;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 1050;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            background-color: rgba(0, 0, 7, 0.85);
+            cursor: zoom-out;
+        }
+
+        .lightbox.open {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .lightbox img {
+            max-width: 100%;
+            max-height: calc(100% - 2rem);
+            background-color: #ffffff;
+            border: 1rem solid #ffffff;
+            box-shadow: 0 .5rem .75rem rgba(0, 0, 0, 0.5);
+            cursor: default;
+        }
+
+        .lightbox-credit {
+            margin-top: .5rem;
+            color: #ffffff;
+            font-size: .875rem;
+        }
+
+        .photo-credit {
+            display: block;
+            margin-top: .25rem;
+            color: #757575;
+        }
+    </style>
+
+</head>
+
+<body>
+		<main>
+				<section>
+
+                        <div class="bg-light p-3 mt-2">
+                            <h3 class="h5">Gallery for Multiscale Human Touchpoints at Berlin Science Week 2026</h3>
+                            <div class="row">
+                                <div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img
+                                            class="img-fluid img-thumbnail w-100" src="img/1.png"
+                                            alt="BSW 1"></div>
+                                </div>
+                                <div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/2.png" alt="BSW 2"
+                                            data-credit="Photo credit Berlin Institute of Health."></div>
+                                    <small class="photo-credit">Photo credit Berlin Institute of Health.</small>
+                                </div>
+                                <div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/3.jpeg" alt="BSW 3"></div>
+                                </div>
+                                <div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/4.jpeg" alt="BSW 4"></div>
+                                </div>
+                                <div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/5.png" alt="BSW 5"></div>
+                                </div>
+								<div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/6.png" alt="BSW 6"></div>
+                                </div>
+								<div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/7.jpeg" alt="BSW 7"
+                                            data-credit="Photo credit Berlin Institute of Health."></div>
+                                    <small class="photo-credit">Photo credit Berlin Institute of Health.</small>
+                                </div>
+								<div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/8.jpeg" alt="BSW 8"></div>
+                                </div>
+								<div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/9.jpeg" alt="BSW 9"></div>
+                                </div>
+								<div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/10.jpeg" alt="BSW 10"></div>
+                                </div>
+								<div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/11.jpeg" alt="BSW 11"></div>
+                                </div>
+								<div class="col-12 col-sm-4 pt-3">
+                                    <div class="shadow-sm d-block"><img class="img-fluid img-thumbnail w-100"
+                                            src="img/12.jpeg" alt="BSW 12"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+        </main>
+
+        <footer class="main-footer">
+            <p class="footer-content"><small>©
+                    <script>
+                        new Date().getFullYear() > 2010 && document.write(new Date().getFullYear());
+                    </script> All Rights
+                    Reserved.
+                </small></p>
+        </footer>
+
+    </div>
+    <div class="lightbox" id="lightbox"><img src="" alt=""><small class="lightbox-credit"></small></div>
+    <script src="js/bootstrap.bundle.min.js" async defer></script>
+    <script>
+        var lightbox = document.getElementById("lightbox"),
+            lightboxImg = lightbox.querySelector("img"),
+            lightboxCredit = lightbox.querySelector(".lightbox-credit");
+        document.querySelectorAll("main .img-thumbnail").forEach(function (img) {
+            img.addEventListener("click", function () {
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightboxCredit.textContent = img.dataset.credit || "";
+                lightbox.classList.add("open");
+            });
+        });
+        // Clicking anywhere off the image closes it
+        lightbox.addEventListener("click", function (e) {
+            if (e.target !== lightboxImg) {
+                lightbox.classList.remove("open");
+            }
+        });
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                lightbox.classList.remove("open");
+            }
+        });
+    </script>
+    <script>
+        var box = $(".box-inner"), x;
+        $(".arrow").click(function () {
+            if ($(this).hasClass("arrow-right")) {
+                x = ((box.width() / 2)) + box.scrollLeft();
+                box.animate({
+                    scrollLeft: x,
+                })
+            } else {
+                x = ((box.width() / 2)) - box.scrollLeft();
+                box.animate({
+                    scrollLeft: -x,
+                })
+            }
+        })
+    </script>
+</body>
+
+</html>
